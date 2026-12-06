@@ -1,0 +1,348 @@
+{
+  "lang": "it",
+  "locale": "it_IT",
+  "meta": {
+    "title": "Riparazione computer a Palencia | Dr. PC Venezuela a domicilio",
+    "description": "Tecnico informatico a domicilio a Palencia e supporto remoto. Riparazione PC, dati, reti e cybersicurezza. WhatsApp: +34 672 869 534.",
+    "ogTitle": "Riparazione computer a Palencia | Dr. PC Venezuela",
+    "ogDescription": "Dr. PC Venezuela · Servizi informatici a domicilio a Palencia. Informatica e cybersicurezza, assistenza remota da Palencia.",
+    "ogImageAlt": "Logo Dr. PC Venezuela — Servizi informatici a Palencia"
+  },
+  "nav": {
+    "services": "Servizi",
+    "scanner": "Diagnostica",
+    "process": "Come lavoro",
+    "about": "Chi sono",
+    "aiResources": "IA gratis",
+    "faq": "FAQ",
+    "contact": "Contatti",
+    "menuLabel": "Apri menu di navigazione",
+    "themeLabel": "Cambia tema chiaro/scuro",
+    "langLabel": "Seleziona lingua",
+    "skipToContent": "Vai al contenuto principale"
+  },
+  "hero": {
+    "badge": "Palencia e dintorni · Supporto remoto globale",
+    "h1": "Riparazione computer a Palencia",
+    "typingHeadline": "La tua tecnologia, senza problemi.",
+    "slogan": "Dr. PC Venezuela · Servizi informatici a domicilio a Palencia",
+    "secondary": "Informatica e cybersicurezza, assistenza remota da Palencia verso qualsiasi luogo.",
+    "ctaWhatsapp": "Scrivi su WhatsApp",
+    "ctaAppointment": "Richiedi appuntamento",
+    "whatsappPrefill": "Ciao, ho bisogno di aiuto o consulenza a Palencia",
+    "logoAlt": "Logo ufficiale di Dr. PC Venezuela",
+    "counters": [
+      { "value": 20, "suffix": "+", "label": "Anni di esperienza (dal 2005)" },
+      { "value": 45, "suffix": "+", "label": "Certificazioni e corsi tecnici" }
+    ]
+  },
+  "scanner": {
+    "badge": "Scanner diagnostico interattivo",
+    "title": "Cosa succede al tuo dispositivo?",
+    "subtitle": "Seleziona il sintomo principale per ricevere un orientamento iniziale sicuro e aprire WhatsApp con il messaggio pronto.",
+    "resultBadge": "Orientamento preliminare",
+    "disclaimer": "Questo orientamento è informativo e non sostituisce la verifica tecnica. Nessun prezzo o tempistica fissata prima della diagnosi.",
+    "ctaPrefix": "Chiedi su WhatsApp per questo caso",
+    "whatsappTemplate": "Ciao, ho bisogno di aiuto o consulenza a Palencia. Il mio problema è: ",
+    "options": [
+      {
+        "id": "slow",
+        "label": "Molto lento o si blocca",
+        "tag": "Prestazioni",
+        "advice": "Può dipendere da processi in background, spazio pieno, temperature alte o usura del disco. Evita finti programmi miracolosi e salva una copia dei file importanti."
+      },
+      {
+        "id": "nopower",
+        "label": "Non si accende o schermo nero",
+        "tag": "Hardware",
+        "advice": "Controlla cavo o caricatore e prova un'altra presa. Se senti odore di bruciato, scintille o è entrato liquido, scollega subito dalla corrente e non riaccendere."
+      },
+      {
+        "id": "virus",
+        "label": "Virus, pop-up o avvisi sospetti",
+        "tag": "Cybersicurezza",
+        "advice": "Non chiamare mai numeri di falsi supporti e non pagare falsi antivirus. Scollega da internet se noti attività anomale e verifica gli account da un altro dispositivo sicuro."
+      },
+      {
+        "id": "wifi",
+        "label": "Wi-Fi lento o nessuna connessione",
+        "tag": "Reti",
+        "advice": "Verifica se accade su tutti i dispositivi o su uno solo. Riavviare una volta il router esclude blocchi temporanei; cadute continue richiedono verifica di canale, posizione o cavi."
+      },
+      {
+        "id": "data",
+        "label": "File persi o disco illeggibile",
+        "tag": "Dati",
+        "advice": "Molto importante: smetti subito di usare il disco o la scheda per non sovrascrivere i dati recuperabili. Non formattare e non avviare riparazioni automatiche."
+      },
+      {
+        "id": "other",
+        "label": "Altro problema o progetto digitale",
+        "tag": "Consulenza",
+        "advice": "Installazione software, smart working, sito locale o automazione con IA per la tua attività: raccontami brevemente di cosa hai bisogno."
+      }
+    ]
+  },
+  "services": {
+    "badge": "Soluzioni per privati, PMI e istituzioni",
+    "title": "Servizi informatici a Palencia e da remoto",
+    "subtitle": "Oltre 20 anni di esperienza (dal 2005) nella cura di computer, reti, dati e presenza digitale.",
+    "clientsNote": "Assistiamo privati, PMI e istituzioni.",
+    "items": [
+      {
+        "icon": "laptop",
+        "tag": "A domicilio",
+        "title": "Riparazione portatili a domicilio Palencia e PC (reparación de portátiles a domicilio Palencia)",
+        "desc": "Diagnosi e riparazione di PC fissi e portatili: guasti hardware, lentezza, blocchi e messa a punto."
+      },
+      {
+        "icon": "wrench",
+        "tag": "Prevenzione",
+        "title": "Manutenzione preventiva — Tecnico informatico Palencia (técnico informático Palencia)",
+        "desc": "Pulizia interna, controllo termico, aggiornamenti e ottimizzazione per allungare la vita del dispositivo."
+      },
+      {
+        "icon": "database",
+        "tag": "Recupero file",
+        "title": "Recupero dati Palencia (recuperación de datos Palencia)",
+        "desc": "Valutazione e recupero di documenti, foto e cartelle dopo cancellazioni accidentali o errori logici."
+      },
+      {
+        "icon": "layers",
+        "tag": "Configurazione",
+        "title": "Installazione software e sistemi",
+        "desc": "Installazione pulita e configurazione di sistemi operativi, suite d'ufficio, driver e programmi quotidiani."
+      },
+      {
+        "icon": "wifi",
+        "tag": "Connettività",
+        "title": "Reti e Wi-Fi per casa e ufficio",
+        "desc": "Configurazione router, access point, miglioramento copertura Wi-Fi e reti locali stabili."
+      },
+      {
+        "icon": "shield",
+        "tag": "Cybersicurezza",
+        "title": "Sicurezza digitale e cybersicurezza",
+        "desc": "Rimozione malware, protezione account, strategie di backup e difesa pratica contro truffe online."
+      },
+      {
+        "icon": "globe",
+        "tag": "Spagna e mondo",
+        "title": "Supporto remoto da Palencia",
+        "desc": "Connessione cifrata solo con il tuo consenso esplicito per risolvere problemi software ovunque ti trovi."
+      },
+      {
+        "icon": "store",
+        "tag": "Visibilità locale",
+        "title": "Siti web e profilo Google per attività",
+        "desc": "Siti veloci e ottimizzazione del profilo Google per farti trovare dai clienti locali."
+      },
+      {
+        "icon": "sparkles",
+        "tag": "Produttività IA",
+        "title": "Automazione e IA per piccole imprese",
+        "desc": "Adozione pratica di strumenti di intelligenza artificiale e flussi automatici per risparmiare tempo."
+      }
+    ]
+  },
+  "process": {
+    "badge": "Metodo chiaro",
+    "title": "Come lavoro in 3 passaggi",
+    "subtitle": "Senza spostamenti inutili né gergo confuso.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Mi scrivi e valuto il caso",
+        "desc": "A casa tua, in ufficio o da remoto. Mi racconti cosa succede e concordiamo l'intervento."
+      },
+      {
+        "num": "02",
+        "title": "Diagnosi",
+        "desc": "Individuo la causa reale del problema o dell'esigenza tecnica e ti spiego con chiarezza le opzioni."
+      },
+      {
+        "num": "03",
+        "title": "Intervento secondo la tua scelta",
+        "desc": "In base alla tua decisione, riparo sul posto oppure ritiro il dispositivo, lo sistemo e te lo restituisco."
+      }
+    ],
+    "scheduleTitle": "Disponibilità e appuntamenti",
+    "scheduleText": "Assistenza a domicilio su appuntamento, anche nei fine settimana. Scrivimi su WhatsApp a qualsiasi ora e ti confermo quando posso passare."
+  },
+  "about": {
+    "storyBadge": "La mia storia",
+    "storyTitle": "Da Barquisimeto a Palencia: un nome che viaggia con me",
+    "storyParagraphs": [
+      "Sono nato professionalmente come Dr. PC Barlovento, poi Dr. PC Valencia e successivamente Barquisimeto. Finché ho scelto Dr. PC Venezuela, perché il nome restasse mio ovunque andassi.",
+      "Oggi lavoro da Palencia con l'orgoglio di essere venezuelano, con esperienza tecnica dal 2005, aiutando persone e aziende in Castiglia e León e in ogni parte del mondo."
+    ],
+    "bioBadge": "Chi sono",
+    "bioTitle": "Lisandro Gil",
+    "bioQuote": "«Tecnologia applicata per risolvere problemi reali. Comprensibile, sicura e utile.»",
+    "bioIntro": "Affianco privati, PMI e istituzioni unendo esperienza pratica in sistemi, cybersicurezza, analisi dati e IA applicata.",
+    "credentials": [
+      "Oltre 30 anni di percorso in tecnologia e gestione",
+      "Oltre 20 anni di esperienza nel supporto informatico (dal 2005)",
+      "Certificato in Cybersicurezza di Google",
+      "30 corsi IBM SkillsBuild su IA e agenti",
+      "Power BI e Python",
+      "Pilota di droni AESA A1/A3",
+      "Volontario tecnico e formatore presso Cruz Roja Palencia"
+    ],
+    "portfolioCta": "Vedi il portfolio completo"
+  },
+  "aiResources": {
+    "badge": "Risorse IA gratuite",
+    "title": "Directory pratica di strumenti e agenti IA",
+    "desc": "La mia directory di strumenti e agenti IA, gratuiti e a pagamento, per permettere a chiunque di iniziare a usare l'IA con criterio pratico e utilità reale.",
+    "highlights": [
+      "Selezione curata di strumenti gratuiti e a pagamento",
+      "Approccio chiaro e didattico senza perdere tempo",
+      "Pensato per produttività e piccole imprese"
+    ],
+    "cta": "Esplora la directory IA"
+  },
+  "reviews": {
+    "badge": "Recensioni Google",
+    "title": "La tua opinione conta a Palencia",
+    "desc": "Se ho già riparato il tuo computer, configurato la rete o consigliato la tua attività, condividi la tua esperienza reale direttamente su Google.",
+    "button": "Lasciami una recensione",
+    "note": "Apre la pagina ufficiale delle recensioni Google in una nuova scheda."
+  },
+  "faq": {
+    "badge": "Domande frequenti",
+    "title": "Domande comuni sul servizio",
+    "subtitle": "Informazioni chiare prima dell'appuntamento.",
+    "items": [
+      {
+        "q": "Avete un negozio aperto al pubblico a Palencia?",
+        "a": "No, non c'è un locale aperto al pubblico. Lavoro a domicilio a Palencia e dintorni e da remoto in tutta la Spagna e nel mondo."
+      },
+      {
+        "q": "Quali sono gli orari?",
+        "a": "Assistenza a domicilio su appuntamento, anche nei fine settimana. Scrivimi su WhatsApp a qualsiasi ora e ti confermo quando posso passare."
+      },
+      {
+        "q": "Come funziona il servizio passo dopo passo?",
+        "a": "Mi scrivi e valuto il caso (a casa tua, in ufficio o da remoto), poi effettuo la diagnosi e, in base alla tua scelta, riparo sul posto o ritiro, riparo e riconsegno il dispositivo."
+      },
+      {
+        "q": "Quali sono i prezzi?",
+        "a": "[PENDIENTE: tariffe indicative]. Ogni caso viene valutato dopo la diagnosi per informarti prima di procedere."
+      },
+      {
+        "q": "Lavorate anche con aziende oltre ai privati?",
+        "a": "Sì, assisto privati, PMI e istituzioni per riparazioni, manutenzione, reti, cybersicurezza, siti web e automazione con IA."
+      },
+      {
+        "q": "Il supporto remoto è sicuro?",
+        "a": "Sì, ci colleghiamo con uno strumento cifrato solo dietro tuo consenso esplicito. Vedi tutto sullo schermo e puoi chiudere quando vuoi."
+      },
+      {
+        "q": "Cosa fare se ho perso file o il PC non si avvia?",
+        "a": "Smetti di usare il disco interessato per non sovrascrivere dati e scrivimi su WhatsApp al +34 672 869 534."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Contatto diretto",
+    "title": "Parliamo del tuo dispositivo o progetto",
+    "subtitle": "Scrivimi via WhatsApp, email o modulo: contatto diretto senza intermediari.",
+    "phoneLabel": "Telefono e WhatsApp",
+    "emailLabel": "Email",
+    "areaLabel": "Zona di servizio",
+    "areaValue": "Palencia e dintorni (a domicilio) · Spagna e mondo (remoto)",
+    "scheduleLabel": "Appuntamenti e disponibilità",
+    "mapTitle": "Copertura senza negozio pubblico",
+    "mapLocal": "Palencia e dintorni — Servizio a domicilio",
+    "mapRemote": "Spagna e mondo — Supporto remoto",
+    "mapNote": "Nessun indirizzo pubblico. Interventi a domicilio o in ufficio su appuntamento.",
+    "formTitle": "Richiedi appuntamento o invia messaggio",
+    "formSubtitle": "Risponderò via WhatsApp o email.",
+    "fields": {
+      "name": "Nome",
+      "namePlaceholder": "Il tuo nome",
+      "phone": "Telefono o WhatsApp",
+      "phonePlaceholder": "+34 600 000 000",
+      "email": "Email",
+      "emailPlaceholder": "tua@email.it",
+      "clientType": "Tipo di cliente",
+      "clientOptions": ["Privato", "PMI / Professionista", "Istituzione"],
+      "message": "Come posso aiutarti?",
+      "messagePlaceholder": "Descrivi il problema o il servizio richiesto a Palencia o da remoto...",
+      "privacyPrefix": "Ho letto e accetto la ",
+      "privacyLink": "Informativa sulla Privacy",
+      "submit": "Invia richiesta",
+      "sending": "Invio in corso...",
+      "successTitle": "Richiesta inviata correttamente",
+      "successBody": "Grazie per il messaggio. Ti contatterò al più presto. Se è urgente scrivimi su WhatsApp.",
+      "errorBody": "Impossibile inviare il modulo ora. Scrivimi su WhatsApp al +34 672 869 534 o a dr.pc.vzla@gmail.com."
+    }
+  },
+  "assistant": {
+    "buttonLabel": "Assistente Dr. PC",
+    "title": "Assistente Dr. PC",
+    "badge": "Assistente IA",
+    "disclosure": "Sono un assistente virtuale IA automatizzato. Per diagnosi definitive o appuntamenti, parla con Lisandro.",
+    "privacyWarning": "Per sicurezza, non inserire password, PIN o dati bancari qui.",
+    "welcome": "Ciao! Sono l'Assistente IA di Dr. PC Venezuela. Posso orientarti sui servizi a Palencia, supporto remoto, metodo di lavoro e primi passi. Come posso aiutarti?",
+    "placeholder": "Scrivi la tua domanda (senza password)...",
+    "send": "Invia",
+    "whatsappCta": "Parla con Lisandro su WhatsApp",
+    "quickPrompts": [
+      "Venite a domicilio a Palencia?",
+      "Come funziona il servizio?",
+      "Il mio PC è molto lento",
+      "Quali sono gli orari?"
+    ],
+    "rateLimitMsg": "Hai raggiunto il limite di messaggi per questa sessione. Continua direttamente con Lisandro su WhatsApp.",
+    "fallbackPrefix": "Risposta orientativa (modalità FAQ offline): "
+  },
+  "footer": {
+    "tagline": "Dr. PC Venezuela · Servizi informatici a domicilio a Palencia",
+    "rights": "Dr. PC Venezuela · Palencia, Spagna",
+    "legal": "Note Legali",
+    "privacy": "Privacy",
+    "cookies": "Cookie",
+    "socialsLabel": "Social network"
+  },
+  "cookieBanner": {
+    "text": "Questo sito può utilizzare cookie analitici se vengono attivati strumenti di misurazione. Puoi accettare o rifiutare.",
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "moreInfo": "Cookie Policy"
+  },
+  "legalModal": {
+    "close": "Chiudi",
+    "aviso": {
+      "title": "Note Legali (LSSI-CE)",
+      "body": [
+        "Titolare: Lisandro Gil — Marchio: Dr. PC Venezuela.",
+        "Codice Fiscale / NIF: [PENDIENTE: NIF/DNI del titular para Aviso Legal LSSI].",
+        "Area di attività: Palencia e dintorni (a domicilio, senza negozio pubblico) e supporto remoto.",
+        "Dominio web: [PENDIENTE: dominio].",
+        "Contatto: dr.pc.vzla@gmail.com · Telefono / WhatsApp: +34 672 869 534.",
+        "Proprietà intellettuale: Testi, struttura, codice e grafica propria appartengono al titolare."
+      ]
+    },
+    "privacidad": {
+      "title": "Informativa sulla Privacy (GDPR)",
+      "body": [
+        "Titolare del trattamento: Lisandro Gil (Dr. PC Venezuela), dr.pc.vzla@gmail.com, +34 672 869 534.",
+        "Finalità: Gestire richieste di informazioni, appuntamenti e assistenza tramite modulo, email o WhatsApp.",
+        "Base giuridica: Consenso esplicito e misure precontrattuali su tua richiesta.",
+        "Conservazione: Solo per il tempo necessario a gestire la richiesta e gli obblighi di legge.",
+        "Destinatari: Nessuna cessione a terzi salvo obblighi legali o hosting tecnico (Netlify).",
+        "Diritti: Accesso, rettifica, cancellazione, opposizione, limitazione e portabilità scrivendo a dr.pc.vzla@gmail.com."
+      ]
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "body": [
+        "Questo sito rispetta la tua privacy. Google Search Console non installa cookie di tracciamento sui visitatori.",
+        "Preferenze locali: Solo tema (chiaro/scuro) e lingua vengono salvati in localStorage.",
+        "Se in futuro venissero attivati cookie analitici, verrà mostrato prima il banner di consenso."
+      ]
+    }
+  }
+}

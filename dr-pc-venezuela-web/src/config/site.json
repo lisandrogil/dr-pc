@@ -1,0 +1,37 @@
+{
+  "brandName": "Dr. PC Venezuela",
+  "ownerName": "Lisandro Gil",
+  "ownerTaxId": "[PENDIENTE: NIF/DNI del titular para Aviso Legal LSSI]",
+  "domain": "[PENDIENTE: dominio]",
+  "phoneDisplay": "+34 672 869 534",
+  "phoneHref": "+34672869534",
+  "whatsappNumber": "34672869534",
+  "email": "dr.pc.vzla@gmail.com",
+  "locationLabel": "Palencia y alrededores",
+  "regionLabel": "Castilla y León, España",
+  "experienceSince": 2005,
+  "counters": {
+    "yearsExperience": 20,
+    "certifications": 45
+  },
+  "links": {
+    "reviews": "https://g.page/r/CZQHUMFSPzAlEBM/review",
+    "portfolio": "https://lisandrogil.netlify.app/",
+    "aiDirectory": "https://drpc-ia-portafolio.onrender.com/",
+    "instagram": "https://instagram.com/drpcvzla",
+    "facebook": "https://facebook.com/doctorpcvzla",
+    "twitter": "https://twitter.com/drpcvzla"
+  },
+  "seo": {
+    "googleSiteVerification": "[PENDIENTE: código de verificación de Google Search Console]",
+    "analyticsEnabled": false
+  },
+  "languages": [
+    { "code": "es", "label": "ES", "name": "Español", "path": "/", "hreflang": "es" },
+    { "code": "en", "label": "EN", "name": "English", "path": "/en/", "hreflang": "en" },
+    { "code": "de", "label": "DE", "name": "Deutsch", "path": "/de/", "hreflang": "de" },
+    { "code": "fr", "label": "FR", "name": "Français", "path": "/fr/", "hreflang": "fr" },
+    { "code": "pt", "label": "PT", "name": "Português", "path": "/pt/", "hreflang": "pt" },
+    { "code": "it", "label": "IT", "name": "Italiano", "path": "/it/", "hreflang": "it" }
+  ]
+}

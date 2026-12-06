@@ -1,0 +1,11 @@
+{
+  "name": "dr-pc-venezuela-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web oficial de Dr. PC Venezuela — Servicios informáticos a domicilio en Palencia y soporte remoto.",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npx netlify-cli dev"
+  }
+}

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://[PENDIENTE: dominio]/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE: dominio]/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE: dominio]/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://[PENDIENTE: dominio]/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://[PENDIENTE: dominio]/fr/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[PENDIENTE: dominio]/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://[PENDIENTE: dominio]/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE: dominio]/" />
+  </url>
+  <url>
+    <loc>https://[PENDIENTE: dominio]/en/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE: dominio]/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE: dominio]/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://[PENDIENTE: dominio]/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://[PENDIENTE: dominio]/fr/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[PENDIENTE: dominio]/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://[PENDIENTE: dominio]/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE: dominio]/" />
+  </url>
+  <url>
+    <loc>https://[PENDIENTE: dominio]/de/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE: dominio]/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE: dominio]/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://[PENDIENTE: dominio]/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://[PENDIENTE: dominio]/fr/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[PENDIENTE: dominio]/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://[PENDIENTE: dominio]/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE: dominio]/" />
+  </url>
+  <url>
+    <loc>https://[PENDIENTE: dominio]/fr/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE: dominio]/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE: dominio]/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://[PENDIENTE: dominio]/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://[PENDIENTE: dominio]/fr/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[PENDIENTE: dominio]/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://[PENDIENTE: dominio]/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE: dominio]/" />
+  </url>
+  <url>
+    <loc>https://[PENDIENTE: dominio]/pt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE: dominio]/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE: dominio]/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://[PENDIENTE: dominio]/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://[PENDIENTE: dominio]/fr/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[PENDIENTE: dominio]/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://[PENDIENTE: dominio]/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE: dominio]/" />
+  </url>
+  <url>
+    <loc>https://[PENDIENTE: dominio]/it/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://[PENDIENTE: dominio]/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://[PENDIENTE: dominio]/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://[PENDIENTE: dominio]/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://[PENDIENTE: dominio]/fr/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://[PENDIENTE: dominio]/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://[PENDIENTE: dominio]/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://[PENDIENTE: dominio]/" />
+  </url>
+</urlset>
